@@ -10,7 +10,8 @@ Its important to be patient when learning syntax. Let's start:
 * Its a markup language for  creating webpages/documents, but purely presentational.
 * It is the Building block of the Web
 
-## #What we need to start
+## What we need to start
+
 * A web browser: For this session, we will use Google Chrome
 * A Text Editor: This instruction is in **Sublime Text**. You may use Visual Studio Code
 
@@ -37,6 +38,11 @@ Its important to be patient when learning syntax. Let's start:
 
 ## HTML Page Structure
 > [https://canvas.instructure.com/courses/1268914/files/folder/Special%20Recap%20CLass%20Files?preview=61970020](HTML Structure)
+
+`<!DOCTYPE html>`
+* _**declaration. Should be first thing on the webpage.**_
+This is usually followed by <html>
+<head>
 
 # Step 1 - Create the .HTML file
 
