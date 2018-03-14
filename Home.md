@@ -36,10 +36,11 @@ Its important to be patient when learning syntax. Let's start:
 * _Some tags close themselves (XHTML)_
 
 ## HTML Page Structure
-![HTML Structure 1](C:\Users\funan\Desktop\snips for recapclass\html-5-page-structure.jpg)
+> [https://canvas.instructure.com/courses/1268914/files/folder/Special%20Recap%20CLass%20Files?preview=61970020](HTML Structure)
 
 # Step 1 - Create the .HTML file
 
+[https://canvas.instructure.com/courses/1268914/files/folder/Special%20Recap%20CLass%20Files?preview=61970019](Sample HTML file [specialrecapclass])
 See File 1: **specialrecapclass.html**
 
 
