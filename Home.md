@@ -40,7 +40,8 @@ Its important to be patient when learning syntax. Let's start:
 
 # Step 1 - Create the .HTML file
 
-[https://canvas.instructure.com/courses/1268914/files/folder/Special%20Recap%20CLass%20Files?preview=61970019](Sample HTML file [specialrecapclass])
+> [https://canvas.instructure.com/courses/1268914/files/folder/Special%20Recap%20CLass%20Files?preview=61970019](Sample HTML file [specialrecapclass])
+
 See File 1: **specialrecapclass.html**
 
 
