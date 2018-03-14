@@ -30,12 +30,14 @@ Its important to be patient when learning syntax. Let's start:
 `<br/> (self closing)`
 `<br>(fine in HTML5)`
 
+
+
 ### To Note:
 * Element names are surrounded by **angle brackets**
 * Normally come in pairs (start tag and end tag)
 * End tag is usually same but with a **forward slash**
 * _Some tags close themselves (XHTML)_
-
+* `<!--` is used to insert comments
 ## HTML Page Structure
 > [https://canvas.instructure.com/courses/1268914/files/folder/Special%20Recap%20CLass%20Files?preview=61970020](HTML Structure)
 
