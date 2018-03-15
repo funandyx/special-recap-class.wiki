@@ -41,7 +41,7 @@ Its important to be patient when learning syntax. Let's start:
 
 ## HTML Page Structure
 ![HTML Structure](http://oi68.tinypic.com/nd7a6o.jpg)
-> [https://canvas.instructure.com/courses/1268914/files/folder/Special%20Recap%20CLass%20Files?preview=61970020](HTML Structure)
+
 
 `<!DOCTYPE html>`
 * _**declaration. Should be first thing on the webpage.**_
@@ -190,8 +190,13 @@ Alternatively, the image can also be wrapped up. Browsers do not only open web l
 
 
 # Step 1 - Create the .HTML file
-
-> [https://canvas.instructure.com/courses/1268914/files/folder/Special%20Recap%20CLass%20Files?preview=61970019](Sample HTML file [specialrecapclass])
+## Expected Outcome
+![Output-1](http://i68.tinypic.com/nlsk8w.png)
+![Ouput-2](http://i64.tinypic.com/10nx99e.png)
+![Output-3](http://i66.tinypic.com/mtqpkw.png)
 
 See File 1: **specialrecapclass.html**
 
+
+# Step 2 - Link Blog to Website
+## Expected Outcome
