@@ -36,10 +36,37 @@ Linking an external .CSS file. See example below.
 
 * Color names can be used (`color: red`, blue, etc)
 * HTML5 color names can be used (`background:coral`)
-* Hexadecimal form (`color: #00ff00;`). `00000`=black; `ffffff`=white for example; Shortcuts can also be used such as:` #ff3344` can be replaced with `#f34`
+* Hexadecimal form (`color: #00ff00;`). `00000`=black; `ffffff`=white for example; Shortcuts can also be used such as:` #ff3344` can be replaced with `#f34`where there are 3 pairs of repeating digits in hexadecimals.
 * RGB (`color:rgb(0,0,255);`)
 
 ![Sample](http://i64.tinypic.com/2cxtfv8.gif)
+
+### Fonts and Font-Family
+* Web safe list commonly used such as: `font-family: Arial, Helvetica, Sans-Serif;`
+* `font-size:16px;`. px=pixels
+* `font-weight:normal;`
+* In place of all the above, you can also use: `font: normal 16px Arial, Helvetica, Sans-Serif;`
+
+### Line Height
+* `line-height:1.6em` (This is usually used). You can also use `line-height:3px` to get the same outcome but not advised!
+
+
+### Wrapping in <Div>
+* In our example, we wrapped `<body>` (head `<h1>` & paragraph `<p>`) in `<div class="box-1"`
+
+### Class vs id in the HTML file
+
+* class and id are not exceptionally different when it comes to the browser enforcement. But, id can be considered as unique (e.g. .main-nav bar) while class is not unique, like it may be re-used elsewhere (e.g., "box-1"). In frameworks like Bootstrap, no ids are used for anything, ONLY classes. 
+
+### Targeting a class
+* Starts with a dot (e.g.,: `.box-1`)
+
+* In our example, we set the width at 960px and the margin at 0. This does not enable push-ins in the browser (i.e, the text will not adjust with the browser). We created a .container in css with a corresponding <div class="container" and applied that to the selected text or area. For example, if we wrapped the width in the container class in css to 960px wide and set margins to auto, it would give it an even amount of spacing around the element. However, it does not still allow for adjustments, so we set the width to a % instead (e.g. `.container{ width:80%; margin:auto;}`
+
+![Div Class](http://i67.tinypic.com/wjx3ma.png)
+
+### Margins and Padding
+![Box Model](http://i65.tinypic.com/fee0d2.png)
 
 
 # Step 1 - Create the .HTML file (this is the second HTML file just for the CSS illustration)
