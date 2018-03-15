@@ -200,3 +200,17 @@ See File 1: **specialrecapclass.html**
 
 # Step 2 - Link Blog to Website
 ## Expected Outcome
+
+![Blog-output](http://i64.tinypic.com/5b71pc.png)
+
+## HTML5 Semantic Tags
+A semantic element clearly describes its meaning to both the browser and the developer.
+`* <header></header>`
+`* <footer></footer>`
+`* <aside></aside>`
+`* <article></article>`
+`* <nav></nav>`
+`* <section></section>`
+`* <details></details>`
+
+![HTML5 Semantic Tags](http://i68.tinypic.com/jzu1c6.jpg)
