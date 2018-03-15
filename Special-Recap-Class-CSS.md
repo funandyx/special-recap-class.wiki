@@ -24,3 +24,20 @@ Using <Style>tags within a single document.
 ### External CSS
 Linking an external .CSS file
 
+
+
+
+
+# Step 1 - Create the .HTML file (this is the second HTML file just for the CSS illustration)
+
+## Expected Outcome
+![CSS-output-1](http://i66.tinypic.com/nevokg.png)
+![CSS output-2](http://i66.tinypic.com/55h3qf.png)
+![CSS output-3](http://i67.tinypic.com/w99myo.png)
+
+See File 1: **specialrecapclass2.html**
+
+
+# Step 2 - Link .CSS file in HEAD of HTML file in the Editor
+## Expected Outcome
+![CSS Link in HEAD of HTML file](http://i65.tinypic.com/20872vm.png)
