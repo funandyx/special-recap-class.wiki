@@ -22,10 +22,24 @@ Using <Style>tags within a single document.
 ![Internal CSS example](http://i65.tinypic.com/14m9752.png)
 
 ### External CSS
-Linking an external .CSS file
+Linking an external .CSS file. See example below.
 
 
+## CSS Selectors
+![CSS Selectors](http://i63.tinypic.com/2duckcp.png)
 
+### Constructing a Style rule
+* Each style rule in a style sheet has two main parts: _the selector_, (which determines which elements are affected) and _the declaration_, (which is made up of one or more properties/value pairs, which specifies just what should be done.)
+* Declarations begin and close with _curly braces (brackets)_
+
+### Colors in CSS
+
+* Color names can be used (`color: red`, blue, etc)
+* HTML5 color names can be used (`background:coral`)
+* Hexadecimal form (`color: #00ff00;`). `00000`=black; `ffffff`=white for example; Shortcuts can also be used such as:` #ff3344` can be replaced with `#f34`
+* RGB (`color:rgb(0,0,255);`)
+
+![Sample](http://i64.tinypic.com/2cxtfv8.gif)
 
 
 # Step 1 - Create the .HTML file (this is the second HTML file just for the CSS illustration)
