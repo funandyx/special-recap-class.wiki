@@ -4,6 +4,7 @@
 * CSS is for design and layout mostly
 
 * We will focus on **CSS syntax** here instead of style. We wont focus on Flexbox, animations, transitions and other pseudo elements; Just the essentials of CSS.
+*{ property/value} applies to all. More of reset to default.
 
 # What is CSS?
 ## Cascading Stylesheets
@@ -68,6 +69,28 @@ Linking an external .CSS file. See example below.
 ### Margins and Padding
 ![Box Model](http://i65.tinypic.com/fee0d2.png)
 
+Content block
+* padding is the space inside and margin is the space outside. Written as for example` p{ margin:5px 10px 5px 10px;}` This is same as `margin-top:5px;` `margin-right:10px;` `margin-bottom:5px;` and `margin-left:10px;`
+* If top and bottom are same and right and left also same, we can use a shortcut:`p{ margin: 5px 10px;`
+* Padding follows similar order.
+
+## Adding Borders
+* border align right;left;bottom, top
+* border width, etc.
+
+### Targeted Text Formatting
+* e.g. `.box-1 h1{ font-family:Tahoma;` `font-weight:800;` `font-style:italic;` `text-decoration:underline;` `text-transform:uppercase;` `letter-spacing: 0.2em;` `word-spacing: 1em;` etc.
+
+### Links in CSS
+* Links can be applied globally for example: 
+`a{`
+	`text-decoration: none;`
+	`color:#000;`
+`}`
+
+* a:hover{} changes hover effect.
+* a:active{} for effect when active
+* a:visited{} for links visited, etc
 
 # Step 1 - Create the .HTML file (this is the second HTML file just for the CSS illustration)
 
