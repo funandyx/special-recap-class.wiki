@@ -76,11 +76,10 @@ Linking an external .CSS file. See example below.
 ![CSS output-2](http://i66.tinypic.com/55h3qf.png)
 ![CSS output-3](http://i67.tinypic.com/w99myo.png)
 
-See File 1: **specialrecapclass2.html**
+### See File 1: **specialrecapclass2.html**
 
 
-# Step 2 - Link .CSS file in HEAD of HTML file in the Editor
-## Expected Outcome
-![CSS Link in HEAD of HTML file](http://i65.tinypic.com/20872vm.png)
+### Step 2 - Link .CSS file in HEAD of HTML file in the Editor
+## Expected Outcome![CSS Link in HEAD of HTML file](http://i65.tinypic.com/20872vm.png)
 
-See File 2: **specialrecapclass2.css**
+### See File 2: **specialrecapclass2.css**
