@@ -92,6 +92,13 @@ Content block
 * a:active{} for effect when active
 * a:visited{} for links visited, etc
 
+## Alignment and Floating
+
+
+## Positioning in CSS
+
+
+
 # Step 1 - Create the .HTML file (this is the second HTML file just for the CSS illustration)
 
 ## Expected Outcome
