@@ -41,3 +41,5 @@ See File 1: **specialrecapclass2.html**
 # Step 2 - Link .CSS file in HEAD of HTML file in the Editor
 ## Expected Outcome
 ![CSS Link in HEAD of HTML file](http://i65.tinypic.com/20872vm.png)
+
+See File 2: **specialrecapclass2.css**
