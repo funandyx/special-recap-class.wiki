@@ -40,6 +40,7 @@ Its important to be patient when learning syntax. Let's start:
 * `<!--` is used to insert comments. Not parsed by browser. ONLY developer sees this.
 
 ## HTML Page Structure
+![HTML Structure](http://oi68.tinypic.com/nd7a6o.jpg)
 > [https://canvas.instructure.com/courses/1268914/files/folder/Special%20Recap%20CLass%20Files?preview=61970020](HTML Structure)
 
 `<!DOCTYPE html>`
